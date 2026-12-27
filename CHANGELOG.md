@@ -1,3 +1,9 @@
+## 0.7.3 / 2026-12-27
+
+* Update CI/CD to use ruby 4.1.0
+* Ruby 3.2 is not tested anymore (EOL)
+* Allow simplecov 1.x
+
 ## 0.7.2 / 2025-12-25
 
 * Update CI/CD to use ruby 4.0.0
